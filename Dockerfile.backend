@@ -1,0 +1,30 @@
+# Use official python image
+FROM python:3.11-slim 
+
+#setting work directory
+
+WORKDIR /app 
+
+# copy requirements first to leverage the docker cache
+
+COPY requirements.txt . 
+
+
+# Install dependencies
+
+RUN pip install --no-cache-dir -r requirements.txt
+
+
+
+#Copy The rest of the backend code
+
+COPY . .
+
+# Expose port 5000
+
+EXPOSE 5000
+
+# Run flask app
+
+CMD ["python" , "app.py"]
+
