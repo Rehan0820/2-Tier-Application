@@ -6,6 +6,7 @@ This is a simple 2-tier Flask + MySQL application.
 - Flask-based web application
 - REST API endpoints
 - MySQL database integration
-- Ready for Docker & Jenkins CI/CD (you’ll add those)
+- Dockerized and integrated with Jenkins CI/CD
 
 ## Project Structure
+
